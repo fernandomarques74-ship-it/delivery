@@ -245,9 +245,9 @@ if ( $start <= $now && $now <= $end ) {
 								
                                 <div class="col-md-6">
                                   <?php if($mais_sabores == 'Sim'){ ?>
-                                	<a href="categoria-sabores-<?php echo $url ?>">
+                                	<a href="<?php echo $url_sistema ?>categoria-sabores-<?php echo $url ?>">
                                   <?php }else{ ?>
-                                    <a href="categoria-<?php echo $url ?>">
+                                    <a href="<?php echo $url_sistema ?>categoria-<?php echo $url ?>">
                                   <?php } ?>
                                     <div class="d-flex align-items-center">
                                         <img class="flex-shrink-0 img-fluid " src="sistema/painel/images/categorias/<?php echo $foto ?>" alt="" style="width: 80px;">
@@ -336,7 +336,7 @@ $total_adc = @count($res3);
       
                 
                                 <div class="col-md-6">
-                                  <a href="<?php echo $url_produto ?>">
+                                  <a href="<?php echo $url_sistema ?><?php echo $url_produto ?>">
                                     <div class="d-flex align-items-center">
                                         <img class="flex-shrink-0 img-fluid " src="sistema/painel/images/produtos/<?php echo $foto ?>" alt="" style="width: 70px;">
                                         <div class="w-100 d-flex flex-column text-start ps-4">
@@ -425,7 +425,7 @@ $total_adc = @count($res3);
       
                 
                                 <div class="col-md-6">
-                                  <a href="<?php echo $url_produto ?>">
+                                  <a href="<?php echo $url_sistema ?><?php echo $url_produto ?>">
                                     <div class="d-flex align-items-center">
                                         <img class="flex-shrink-0 img-fluid " src="sistema/painel/images/produtos/<?php echo $foto ?>" alt="" style="width: 70px;">
                                         <div class="w-100 d-flex flex-column text-start ps-4">
@@ -485,6 +485,3 @@ $total_adc = @count($res3);
 
 	</body>
 	</html>
-
-
-

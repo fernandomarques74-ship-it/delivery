@@ -15,10 +15,11 @@ $banco = 'portalpubdelivery_delivery';
 $servidor = 'localhost';
 */
 
-$url_sistema = "http://$_SERVER[HTTP_HOST]/";
-$url = explode("//", $url_sistema);
-if($url[1] == 'localhost/'){
-	$url_sistema = "http://$_SERVER[HTTP_HOST]//";
+$url_sistema = "http://$_SERVER[HTTP_HOST]/delivery/";
+
+// Se não for localhost (servidor de produção), geralmente o sistema fica na raiz
+if($_SERVER['HTTP_HOST'] != 'localhost'){
+    $url_sistema = "http://$_SERVER[HTTP_HOST]/";
 }
 
 date_default_timezone_set('America/Sao_Paulo');
@@ -82,6 +83,8 @@ $latitude_rest = $res[0]['latitude_rest'];
 $longitude_rest = $res[0]['longitude_rest'];
 $distancia_entrega_km = $res[0]['distancia_entrega_km'];
 $valor_km = $res[0]['valor_km'];
+$ifood_client_id = $res[0]['ifood_client_id'];
+$ifood_client_secret = $res[0]['ifood_client_secret'];
 $mais_sabores = $res[0]['mais_sabores'];
 
 $whatsapp_sistema = '55'.preg_replace('/[ ()-]+/' , '' , $telefone_sistema);
